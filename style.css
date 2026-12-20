@@ -1,0 +1,127 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #10002b, #240046, #3c096c, #10002b);
+    background-size: 300% 300%;
+    animation: splash 8s infinite alternate;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 55px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px #a855f7;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.tagline {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #d8b4fe;
+    letter-spacing: 2px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 45px 0;
+}
+
+.box {
+    width: 140px;
+    padding: 25px 10px;
+    background: rgba(139, 92, 246, 0.18);
+    border: 1px solid #a78bfa;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #7c3aed;
+}
+
+.box h2 {
+    font-size: 40px;
+    color: #c4b5fd;
+}
+
+.box p {
+    margin-top: 10px;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+.details h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.details p {
+    color: #e9d5ff;
+    font-size: 15px;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.details div {
+    width: 200px;
+    padding: 20px;
+    background: rgba(139, 92, 246, 0.18);
+    border: 1px solid #a78bfa;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #7c3aed;
+}
+
+.details h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.details p {
+    color: #e9d5ff;
+    font-size: 15px;
+}
+
+
+@keyframes splash {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
